@@ -2,6 +2,10 @@
   background: linear-gradient(to bottom, #fef1a5, #b64926);
 }
 
+.backgroundHome {
+  background: linear-gradient(to bottom, #fef1a5, #b64926);
+}
+
 .pastaName,
 .drink {
   color: #8e2800;
@@ -124,7 +128,7 @@ h5 {
   align-items: center;
 }
 
-article {
+article, .storyText {
   text-align: center;
   width: 700px;
 }
@@ -161,3 +165,24 @@ article {
   color: #ffffff;
 }
 
+.menuLinks {
+  color: #f7f0c8;
+  text-decoration: underline;
+  text-align: center;
+}
+
+.homeMenu {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  gap: 20px;
+  /* width: 800px; */
+  text-align: center;
+  align-items: center;
+}
+
+.homeMenuItem {
+  text-align: center;
+  font-size: 25px;
+  font-family: "Sacramento", cursive;
+}
