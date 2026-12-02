@@ -150,7 +150,7 @@ article, .storyText {
 }
 
 .footer {
-  background-color: #8e2800;
+  background-color: #be3f0d;
   color: #ffffff;
   text-align: center;
   padding: 25px;
@@ -167,8 +167,14 @@ article, .storyText {
 
 .menuLinks {
   color: #f7f0c8;
-  text-decoration: underline;
+  text-decoration: none;
   text-align: center;
+  font-size: 28px;
+}
+
+.drinkText {
+  margin-bottom: 30px; 
+  margin-top: 10px;
 }
 
 .homeMenu {
